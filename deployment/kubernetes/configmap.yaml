@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hospital-config
+  namespace: devforge-development
+data:
+  SERVICE_NAME: "hospital"
+  DATABASE_TYPE: "POSTGRESQL"
+  ENVIRONMENT: "development"
